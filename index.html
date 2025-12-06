@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>נונה – קפה באומנות</title>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #fdf9f5;
+      --brown: #5a4a42;
+      --olive: #7a7265;
+      --light-brown: #d4c8b5;
+      --text: #3c352e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Assistant', sans-serif;
+      background-color: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      height: 80vh;
+      background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 1.5rem;
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      font-weight: 300;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      font-weight: 300;
+    }
+
+    nav {
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      padding: 1.2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--brown);
+      font-weight: 600;
+      margin: 0 1.5rem;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--olive);
+    }
+
+    section {
+      padding: 5rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 3rem;
+      color: var(--brown);
+      font-weight: 300;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .gallery-item {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      aspect-ratio: 4 / 5; /* вертикальные фото будут одинаковой высоты */
+      object-fit: cover;
+    }
+
+    .contact-info {
+      text-align: center;
+      font-size: 1.1rem;
+      line-height: 2;
+    }
+
+    footer {
+      background: var(--brown);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.4rem; }
+      header p { font-size: 1.1rem; }
+      nav ul { flex-direction: column; align-items: center; gap: 0.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1></h1>
+    <p> </p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#gallery">הגלריה</a></li>
+      <li><a href="#contact">לפניות</a></li>
+    </ul>
+  </nav>
+
+  <section id="gallery">
+    <h2 class="section-title">הרגע שלכם בנונה ☕</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <a href="" target="_blank">
+          <img src="https://i.ibb.co/pB1Y0RyH/555748224-1564017877988274-5396441886366198364-n.jpg" alt="קפה באומנות">
+        </a>
+      </div>
+      <div class="gallery-item">
+        <a href="" target="_blank">
+          <img src="https://i.ibb.co/GQqTHwck/571604659-18029824601744474-5464998626726152089-n.jpg" alt="אינטימיות קפה">
+        </a>
+      </div>
+      <div class="gallery-item">
+        <a href="" target="_blank">
+          <img src="https://i.ibb.co/dsy9Kx7G/571961422-18029824562744474-5368379579968702397-n.jpg" alt="אווירה חמה">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">מצא אותנו</h2>
+    <div class="contact-info">
+      <p>sirkin 21 Haifa</p>
+      <p>📞 04-682-9989</p>
+      <p>📧 nunatalpiot@gmail.com</p>
+      <p>9:00-16:30, בשבת סגור</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 נונה. כל הזכויות שמורות. קפה עם משמעות.
+  </footer>
+
+</body>
+</html>
